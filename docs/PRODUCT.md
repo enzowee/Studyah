@@ -1,0 +1,1 @@
+StudYah turns lecture slides, notes and textbook extracts into study decks. Students can study, edit, test themselves and export CSV without an account. Google sign-in provides an optional daily Groq allowance. Decks stay in this browser, separated by account. No sharing or scheduling.

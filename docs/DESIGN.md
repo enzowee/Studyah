@@ -1,0 +1,1 @@
+The workspace uses warm paper, dark ink, bright orange controls and loose pen illustrations. Bricolage Grotesque sets headings and DM Sans sets controls. Keep the upload action central and reuse the same column for study. Sample decks use distinct small subject illustrations.

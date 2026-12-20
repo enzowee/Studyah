@@ -1,0 +1,12 @@
+*
+!package*.json
+!index.html
+!vite.config.mjs
+!src/
+!server/
+!shared/
+!scripts/
+**/.env*
+**/*.sqlite*
+**/*.key
+**/*.pem
